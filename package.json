@@ -1,0 +1,17 @@
+{
+    "name": "typing-arcade",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite apps/standalone",
+        "build": "tsc --noEmit && vite build apps/standalone --base ./",
+        "test": "node --test packages/engine/*.test.ts"
+    },
+    "devDependencies": {
+        "typescript": "^5.9.3",
+        "vite": "^7.2.0",
+        "@types/node": "^22",
+        "@types/react": "^19",
+        "@types/react-dom": "^19"
+    }
+}

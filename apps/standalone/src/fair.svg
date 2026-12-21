@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#64d4ff"/><stop offset="1" stop-color="#ddfff4"/>
+  </linearGradient>
+  <path id="cloud" fill="#fff" d="M0 0a28 28 0 0 1 32-32 43 43 0 0 1 82-7 32 32 0 0 1 43 39Z"/>
+  <g id="tent" stroke="#324065" stroke-width="3" stroke-linejoin="round">
+   <path fill="#ff5379" d="M0 0v-42l42 11-42 12"/>
+   <path fill="#fff9cf" d="M-90 80H90v85H-90z"/>
+   <path fill="#ff7591" stroke="none" d="M-90 80h26v85h-26zm50 0h25v85h-25zm55 0h25v85H15zm49 0h26v85H64z"/>
+   <path fill="#ff5379" d="M-105 80Q-30 45 0 0q30 45 105 80Z"/>
+   <path fill="#fff8d7" stroke="none" d="M-65 78Q-20 41 0 3q20 38 65 75H24Q5 21 0 3q-5 18-24 75Z"/>
+   <path fill="#ffca48" d="M-105 80h210a15 15 0 0 1-30 0 15 15 0 0 1-30 0 15 15 0 0 1-30 0 15 15 0 0 1-30 0 15 15 0 0 1-30 0 15 15 0 0 1-30 0 15 15 0 0 1-30 0Z"/>
+  </g>
+  <g id="spoke"><path d="M0 0V-94" stroke="#fff9e5" stroke-width="4"/><rect x="-11" y="-104" width="22" height="20" rx="6" fill="#ff846b" stroke="#fff9e5" stroke-width="4"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1100v500H0z"/>
+ <g opacity=".85">
+  <use href="#cloud" x="-57" y="168"/><use href="#cloud" x="220" y="235"/>
+  <use href="#cloud" x="790" y="157"/><use href="#cloud" x="999" y="220"/>
+ </g>
+ <path fill="#70d5bc" d="M0 379Q180 277 404 400T830 375Q980 294 1100 370V500H0Z"/>
+ <g transform="translate(907 373)" opacity=".88">
+  <circle r="94" fill="none" stroke="#fff9e5" stroke-width="7"/>
+  <use href="#spoke"/><use href="#spoke" transform="rotate(45)"/><use href="#spoke" transform="rotate(90)"/>
+  <use href="#spoke" transform="rotate(135)"/><use href="#spoke" transform="rotate(180)"/>
+  <use href="#spoke" transform="rotate(225)"/><use href="#spoke" transform="rotate(270)"/><use href="#spoke" transform="rotate(315)"/>
+  <path stroke="#fff9e5" stroke-width="9" fill="none" d="M-45 118 0 0l45 118"/>
+  <circle r="16" fill="#ffcc55" stroke="#fff9e5" stroke-width="6"/>
+ </g>
+ <path fill="#2db6a1" d="M0 417Q200 337 445 426T850 418Q968 395 1100 420V500H0Z"/>
+ <use href="#tent" transform="translate(222 376) scale(.85)"/>
+ <use href="#tent" transform="translate(65 312) scale(1.25)"/>
+ <use href="#tent" transform="translate(1080 348) scale(1.1)"/>
+ <path fill="#83df78" stroke="#249c83" stroke-width="4" d="M-5 466Q200 420 396 468T760 460Q991 426 1105 463V510H-5Z"/>
+</svg>

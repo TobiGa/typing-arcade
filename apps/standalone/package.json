@@ -1,0 +1,12 @@
+{
+    "name": "@typingarcade/standalone",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "@fontsource/fredoka": "^5.2.0",
+        "@typingarcade/engine": "workspace:*",
+        "@typingarcade/content": "workspace:*",
+        "react": "^19",
+        "react-dom": "^19"
+    }
+}
